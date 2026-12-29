@@ -89,19 +89,34 @@ public/fonts/         فونت‌های محلی
 
 طرح‌های Adult، Junior، Family و Night owl به‌ترتیب €480، €160، €920 و €300 در سال هستند. برای پرداخت ماهانه، مبلغ سالانه در ۱٫۰۵ ضرب و بر ۱۲ تقسیم می‌شود. هزینهٔ ورود €60 است؛ طرح Junior هزینهٔ ورود ندارد. مبلغ پرداخت امروز شامل هزینهٔ ورود و نخستین پرداخت است.
 
-## تصاویر و منابع
+## تصاویر پروژه
 
-تصاویر زمین و توپ از مجموعهٔ Baseline در [BuildMotions](https://media.buildmotions.com/templates/baseline/v1/baseline-pose-1.webp) بارگذاری می‌شوند. پنج تصویر اصلی پروژه:
+پنج تصویر استفاده‌شده در بخش داستان، از مجموعهٔ Baseline در BuildMotions هستند:
 
-1. [توپ روی خط زمین](https://media.buildmotions.com/templates/baseline/v1/baseline-pose-1.webp)
-2. [برخورد توپ با خاک](https://media.buildmotions.com/templates/baseline/v1/baseline-pose-2.webp)
-3. [توپ و راکت](https://media.buildmotions.com/templates/baseline/v1/baseline-pose-3.webp)
-4. [توپ در تور](https://media.buildmotions.com/templates/baseline/v1/baseline-pose-4.webp)
-5. [زمین در شب](https://media.buildmotions.com/templates/baseline/v1/baseline-pose-5.webp)
+**توپ روی خط زمین**
 
-بارگذاری تصاویر اصلی به دسترسی مرورگر به این نشانی‌ها نیاز دارد. تصاویر پیش‌نمایش README در خود مخزن قرار دارند.
+![توپ تنیس روی خط سفید زمین خاکی](https://media.buildmotions.com/templates/baseline/v1/baseline-pose-1.webp)
+
+**برخورد توپ با خاک**
+
+![توپ تنیس در حال برخورد با زمین خاکی](https://media.buildmotions.com/templates/baseline/v1/baseline-pose-2.webp)
+
+**توپ و راکت**
+
+![توپ تنیس در کنار زه راکت](https://media.buildmotions.com/templates/baseline/v1/baseline-pose-3.webp)
+
+**توپ در تور**
+
+![توپ تنیس در تور زمین](https://media.buildmotions.com/templates/baseline/v1/baseline-pose-4.webp)
+
+**زمین در شب**
+
+![توپ‌های تنیس روی زمین زیر نورافکن در شب](https://media.buildmotions.com/templates/baseline/v1/baseline-pose-5.webp)
+
+این پنج تصویر از اینترنت بارگذاری می‌شوند. تصاویر پیش‌نمایش دسکتاپ و موبایل در خود پروژه قرار دارند.
 
 ---
 
 **نویسنده: Pari**
+# Tennis-web
 # Tennis-web
