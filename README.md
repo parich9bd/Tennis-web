@@ -2,15 +2,11 @@
 
 یک وب‌سایت تک‌صفحه‌ای برای **Baseline**، یک باشگاه خیالی تنیس خاکی. پروژه با الهام از زمین خاکی، خط سفید زمین و توپ زرد تنیس طراحی شده و داستان باشگاه را در پنج فصل تعاملی روایت می‌کند.
 
-## پیش‌نمایش
+## پیش‌نمایش سایت
 
-نمای دسکتاپ:
+تصویر کامل نسخهٔ دسکتاپ، از صفحهٔ اصلی تا پایین سایت:
 
-![نمای دسکتاپ وب‌سایت Baseline در فصل بازی شبانه](docs/images/desktop.png)
-
-نمای موبایل:
-
-<img src="docs/images/mobile.png" alt="نمای موبایل وب‌سایت Baseline در فصل بازی شبانه" width="320">
+![تصویر سرتاسری سایت Baseline شامل بخش‌های رزرو، مربیگری، مسابقات و عضویت](docs/images/full-site.png)
 
 ## امکانات
 
@@ -89,34 +85,6 @@ public/fonts/         فونت‌های محلی
 
 طرح‌های Adult، Junior، Family و Night owl به‌ترتیب €480، €160، €920 و €300 در سال هستند. برای پرداخت ماهانه، مبلغ سالانه در ۱٫۰۵ ضرب و بر ۱۲ تقسیم می‌شود. هزینهٔ ورود €60 است؛ طرح Junior هزینهٔ ورود ندارد. مبلغ پرداخت امروز شامل هزینهٔ ورود و نخستین پرداخت است.
 
-## تصاویر پروژه
-
-پنج تصویر استفاده‌شده در بخش داستان، از مجموعهٔ Baseline در BuildMotions هستند:
-
-**توپ روی خط زمین**
-
-![توپ تنیس روی خط سفید زمین خاکی](https://media.buildmotions.com/templates/baseline/v1/baseline-pose-1.webp)
-
-**برخورد توپ با خاک**
-
-![توپ تنیس در حال برخورد با زمین خاکی](https://media.buildmotions.com/templates/baseline/v1/baseline-pose-2.webp)
-
-**توپ و راکت**
-
-![توپ تنیس در کنار زه راکت](https://media.buildmotions.com/templates/baseline/v1/baseline-pose-3.webp)
-
-**توپ در تور**
-
-![توپ تنیس در تور زمین](https://media.buildmotions.com/templates/baseline/v1/baseline-pose-4.webp)
-
-**زمین در شب**
-
-![توپ‌های تنیس روی زمین زیر نورافکن در شب](https://media.buildmotions.com/templates/baseline/v1/baseline-pose-5.webp)
-
-این پنج تصویر از اینترنت بارگذاری می‌شوند. تصاویر پیش‌نمایش دسکتاپ و موبایل در خود پروژه قرار دارند.
-
 ---
 
 **نویسنده: Pari**
-# Tennis-web
-# Tennis-web
